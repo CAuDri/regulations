@@ -8,13 +8,43 @@ Points are awarded based on the covered distance, penalties, and achieved multip
 
 \subsection{Scenario}
 
-The track shall imitate a rural road environment, consisting of long straight sections, tight turns and intersections.
-Every track element introduced in Section {\ref{track_layout}} can occure on the track, except for obstacles, barred areas, crosswalks and landmarks.
+The track shall imitate a \HighlightChange{closed-off} road environment, consisting of long straight sections, tight turns and intersections.
+\HighlightChange{
+The following track elements introduced in Section \ref{track_layout} can occur on the track.
+\begin{itemize}
+    \item straight sections and turns
+	\item intersections
+	\item parking zones
+	\item no-passing zones
+	\item two-lane expressways
+	\item speed limits (?)
+	\item slopes
+\end{itemize}
+The expected behavior of the vehicle when encountering these elements is described in Section \ref{elements_free_drive}.
+The following elements will not occur on the track:
+\begin{itemize}
+	\item missing lane markings
+	\item side road junctions
+	\item obstacles
+	\item barred areas
+	\item crosswalks
+	\item landmarks
+\end{itemize}
+}
+\HighlightRemoved{
 All center lane markings  (cf. Section \ref{lane_markings}) can be treated as regular dashed markings.
-Instructions announced by traffic signs can be ignored.
+}
+\HighlightChanged{
+Traffic signs (cf. Section \ref{traffic_signs}) and their road surface markings may be present on the track. 
+Their instructions can be ignored.
+}
 
+\HighlightChange{The vehicle may use the full width of the road, including both driving lanes and may cross the center lane markings at any time.}
+\HighlightRemoved{
 The vehicle is expected to stay in the right driving lane at all times.
-Crossing the lane markings with two or more wheels will result in a penalty.
+}
+Crossing the \HighlightChange{outer} lane markings with two or more wheels will result in a penalty.
+\HighlightNew{The vehicle must follow the designated route in driving direction (cf. Section \ref{designated_route}). Turning around, driving in the wrong direction or taking a different route counts as leaving the designated route.}
 
 \subsection{Elements of the Free Drive Course}
 \label{elements_free_drive}
@@ -23,24 +53,29 @@ The following sections describe the vehicle's expected behavior when encounterin
 
 \subsubsection{Intersections}
 
-Intersections must be crossed driving straight.
+\HighlightChange{Intersections are oriented such that they can be crosssed driving straight. The designated route will always be straight across the interesection, with the vehicle must drive straight through it.}
 Possible give-way, stop lines, mandatory turning directions and regulations concerning the right of way can be ignored.
 
 \subsubsection{No-Passing Zones}
 
-The no passing zone can be treated as a regular section of the track., the double solid line can be treated as if it was a regular dashed marking.
+The no passing zone can be treated as a regular section of the track. 
+The double solid center line may be crossed like any other center line.
 No dynamic obstacles will occure in the no passing zone.
 
 \subsubsection{Parking}
 
-The parking zone can be treated as regular section of the track.
+\HighlightChange{
+The parking zone can be treated as regular section of the track and the parking spaces are not part of the driving lane.
+Entering them counts as leaving the track.
+}
 No parking maneuver has to be performed and the parking slots can be ignored.
-No obstacles will occure in the parking zone.
+No obstacles will occur in the parking zone.
 
 \subsection{Scoring}
 \label{freedrive_scoring}
 
-The covered distance under consideration of penalties will be multiplied by the received multiplier.
+\HighlightChange{The covered distance is measured along the center line of the designated route, independent of the lane used.}
+Under consideration of penalties, it will be multiplied by the received multiplier.
 
 The longest resulting distance will be awarded the maximum number of points.
 The subsequent teams will be scored in relation to the best team.
@@ -57,10 +92,10 @@ The start of an attempt is signaled by the Start Scheduling System (cf. Section 
 	\begin{tabular}{@{}lcc@{}}
 		\toprule
 		\textbf{Violation}                                & \textbf{Maximum Count} & \textbf{Penalty} \\ \midrule
-		Leaving the right lane                            & $\infty$               & 5m               \\
+		\HighlightChange{Leaving the track}                            & $\infty$               & 5m               \\
 		Activation of RC-mode                             & $\infty$               & 5m               \\
 		Faulty activation of the brake light              & 3                      & 2.5m              \\
-		Driving in the wrong direction at an intersection & $\infty$               & 5m               \\
+		\HighlightChange{Leaving the designated route} & $\infty$               & 5m               \\
 		\bottomrule
 	\end{tabular}
 \end{table}
