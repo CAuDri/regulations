@@ -73,67 +73,31 @@ To the front of the start box is an openable gate, marked with a traffic sign an
 An attempt starts with the opening of the gate.
 
 \begin{highlight}
-	\subsubsection{Layout and Placement}
-	\label{start_box_layout}
-
-	The start box has an inner width of 450 mm to 550 mm, measured from wall to wall, and provides a clear height of at least 350 mm.
-	It may be open at the rear end.
-	The side walls can be any physical barrier.
-	The floor of the start box is part of the track and has no bumps or interruptions.
+	The start box has an inner width of 450 mm to 550 mm, an inner length of at least 750 mm and must clear a height of at least 350 mm (cf. Section \ref{fig_start_box}).
+	It may be open at the rear end, and the side walls can be any physical barrier and do not need to extend over the full length.
+	The start box has no floor of its own and the track surface continues inside it without bumps or interruptions.
 	Unless stated otherwise, all dimensions of the start box have a tolerance of $\pm$10 mm.
 
-	The start box contains a single driving lane with a width of 350 mm to 450 mm.
-	The lane is bounded by solid lines on the left, the right and at the rear end of the start box.
-	The walls of the start box are located outside these lines.
-	The lines continue up to the point where the start box lane merges into the track.
-
-	The start box lane merges into the right lane of the track where the track makes a curve.
-	The side line of the track at the merge can be solid and may be crossed to enter the track.
+	The start box contains a single lane with a width of 350 mm to 450 mm, bounded by solid lines on the left, the right and the rear.
+	At the front, the lines continue straight into the right lane of the track, which is located in a curve (cf. Section \ref{fig_start_box_placement}).
+	The side line of the track at the merge can be solid and may be crossed.
 	The starting line is located on the track after the merge.
-	A clearance of at least 100 mm is kept between the start box and the adjacent driving lane.
 
-	The dimensions of the start box are shown in Section \ref{fig_start_box}, an example of the placement in Section \ref{fig_start_box_placement}.
-
-	\subsubsection{Gate}
-	\label{start_box_gate}
-
-	The gate is rigid.
-	Flexible gates (e.g. curtains) are not used.
-	The gate does not need to be fully solid (e.g. it may consist of a frame only), however, the stop sign and the QR code are solid.
-
-	The gate opens to one or both sides and does not move upwards or downwards.
-	It opens outwards, towards the track, and is fully open within 2 s.
-	When open, no part of the gate reaches into any driving lane.
-	The gate remains open for 30 seconds and may be closed afterwards.
-
-	\subsubsection{Gate Markings}
-	\label{start_box_markings}
-
-	The gate is marked with a stop sign on the left and a QR code on the right, centered on the start box lane (cf. Section \ref{fig_start_box_markings}).
-	On a gate with two wings, each wing carries one of the markings.
-	Both markings are mounted flat, perpendicular to the driving direction, with their lower edges 100 mm to 200 mm above the track surface.
-	Both have a size of 150 mm, equivalent to the stop sign and the landmarks on the track, and are spaced at least 50 mm apart.
-	The markings do not exceed the inner width of the start box.
-	The QR code encodes the string \texttt{STOP}.
-
-	\subsubsection{Start Procedure}
-	\label{start_box_procedure}
+	The gate is rigid, but does not need to be solid (e.g. a frame only).
+	It opens outwards to one or both sides and is fully open within 3 s.
+	When open, it keeps the minimum distance to the lane markings of the track specified for artifacts (cf. Section \ref{general_track_configuration}).
+	It remains open for 30 seconds before it may get closed again.
+	The gate has a stop sign on the left and a QR code sign on the right (cf. Section \ref{fig_start_box_markings}).
+	Both signs are solid, 150 mm in size, at least 50 mm apart, centered on the start box lane and within its inner width.
+	They are mounted flat and perpendicular to the driving direction, with their lower edges 100 mm to 200 mm above the track surface.
+	The QR code sign has the layout of the landmarks (cf. Section \ref{landmarks}) and its QR code encodes \texttt{STOP}.
 
 	Up to two team members are allowed to prepare the start of the vehicle in the start box.
 	The vehicle may be placed anywhere inside the start box, facing the gate.
-	The vehicle must not touch the gate.
-	If the vehicle touches or pushes the gate before it opens, the attempt is canceled.
+	If it touches or pushes the gate before it opens, the attempt is canceled.
+	No additional start signal is provided.
+	A red light may indicate the end of the 30 seconds for the teams and the commission
+	The vehicle must not rely on it.
 
-	No additional start signal is provided to the vehicle.
-	The start box may feature a red light that indicates when the 30 seconds have elapsed.
-	It is intended for the teams and the commission only.
-	The light may be visible to the vehicle, but the vehicle must not rely on it.
-
-	\subsubsection{Reference Material}
-	\label{start_box_reference}
-
-	Technical drawings, printable markings, a reference video of the gate opening and a 3D model of the start box are published at
-	\href{https://github.com/CAuDri/regulations/tree/main/reference/start_box}{https://github.com/CAuDri/regulations/tree/main/reference/start\_box}.
-	This material is provided for testing and simulation only.
-	In case of any discrepancy, these regulations take precedence.
+	Printable files of the stop sign (\texttt{traffic\_signs/stop.svg}) and the QR code sign (\texttt{start\_box/gate\_qr\_code.svg}) are available at \href{https://github.com/CAuDri/track-assets}{github.com/CAuDri/track-assets}.
 \end{highlight}
