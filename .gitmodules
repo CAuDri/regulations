@@ -1,0 +1,3 @@
+[submodule "track-assets"]
+	path = source/graphics/track-assets
+	url = https://github.com/CAuDri/track-assets.git
