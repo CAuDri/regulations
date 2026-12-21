@@ -12,6 +12,35 @@ During the dynamic events, the performance of the automated model vehicles will 
 Each event focuses on different aspects of autonomous driving and will be scored individually.
 Teams can freely choose in which events they want to participate.
 
+\begin{highlight}
+The following table gives an overview which track elements (cf. Chapter \ref{track_layout}) can occur in which event.
+Specific regulations for the elements are described in the respective event chapters.
+
+\begin{table}[H]
+	\begin{tabular}{@{}lccc@{}}
+		\toprule
+		\textbf{Track Element} & \textbf{Free Drive} & \textbf{Obstacle Evasion} & \textbf{Navigation} \\ \midrule
+		Straight sections and turns & yes & yes & yes \\
+		Slopes                      & yes & yes & yes \\
+		Missing lane markings       & no  & yes & yes \\
+		Side road junctions         & no  & yes & yes \\
+		Traffic signs               & yes & yes & yes \\
+		Static obstacles            & no  & yes & no  \\
+		Dynamic obstacles           & no  & yes & no  \\
+		Intersections               & yes & yes & yes \\
+		Parking zones               & yes & yes & yes \\
+		No-passing zones            & yes & yes & yes \\
+		Barred areas                & no  & yes & yes \\
+		Crosswalks                  & no  & yes & yes \\
+		Pedestrians                 & no  & yes & no  \\
+		Speed limits                & no  & yes & yes \\
+		Two-lane expressways        & no  & yes & yes \\
+		Landmarks                   & no  & no  & yes \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+\end{highlight}
+
 \section{Event Execution}
 
 The following sections describe the general execution and rules of the dynamic events.
@@ -63,7 +92,8 @@ Any progress made during a canceled attempt will not be counted towards the fina
 \subsection{RC-Mode}
 
 If the vehicle is not able to continue following the track on its own, the team may activate RC-mode in order to get the vehicle back into normal behavior.
-If the vehicle does not return into the right driving lane on its own \HighlightChange{(in the Free Drive Course: onto the track and the designated route)}, RC-mode must be activated immediately.
+If the vehicle leaves the right driving lane and does not return on its own, RC-mode must be activated immediately.
+\HighlightNew{In the Free Drive Course, this applies to leaving the track instead of the right driving lane.}
 Before switching back to autonomous mode, the vehicle must be repositioned on the track within 1 m of the point at which it left the track.
 Each activation of RC-mode is penalized.
 RC-mode is subject to the regulations in Section \ref{rc_mode}.
